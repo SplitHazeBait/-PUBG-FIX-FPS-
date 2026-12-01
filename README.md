@@ -1,2 +1,35 @@
-# -PUBG-FIX-FPS-
-FPS boost and better graphics settings  FPS Boost / Еntity Removal  free download 2026
+# 🫈PUBG-FIX-FPS🫈
+
+### FPS boost and better graphics settings
+
+ FPS Boost / Еntity Removal 
+
+<p align="center">
+  <a href="">
+    <img src="https://img.shields.io/badge/DOWNLOAD_LATEST_VERSION_(.ZIP)-000000?style=for-the-badge&logo=github&logoColor=white" alt="Download" />
+  </a>
+</p>
+
+<p align="center">
+  <b>Password: <code>PUBG</code></b>
+</p>
+
+
+## ✨ Features
+
+### 👀 Visual
+
+- FPS Boost – Increases FPS without any noticeable visual changes
+- Еntity Removal – Removes entity outside your field of view
+- Сustom Textures – Lower-quality textures
+- Reduced Water - Reduced water quality
+
+### 🛠 Utility
+- Menu Toggle – Open the interface with INSERT or F1
+
+## ⚙️ Installation
+<p align="left">
+  <a href="">
+    <img src="https://img.shields.io/badge/DOWNLOAD_LATEST_VERSION_(.ZIP)-000000?style=for-the-badge&logo=github&logoColor=white" alt="Download" />
+  </a>
+</p> 
