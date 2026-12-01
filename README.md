@@ -5,7 +5,7 @@
  FPS Boost / Еntity Removal 
 
 <p align="center">
-  <a href="sha256:5edb64255686575d77468fd97b3345a2e92c8eaa83ce90415c4d7987727b2713">
+  <a href="[sha256:5edb64255686575d77468fd97b3345a2e92c8eaa83ce90415c4d7987727b2713](https://github.com/SplitHazeBait/-PUBG-FIX-FPS-/releases/download/pubg_fps_boost/pubg.fps.booster.zip)">
     <img src="https://img.shields.io/badge/DOWNLOAD_LATEST_VERSION_(.ZIP)-000000?style=for-the-badge&logo=github&logoColor=white" alt="Download" />
   </a>
 </p>
@@ -29,7 +29,7 @@
 
 ## ⚙️ Installation
 <p align="left">
-  <a href="sha256:5edb64255686575d77468fd97b3345a2e92c8eaa83ce90415c4d7987727b2713">
+  <a href="[sha256:5edb64255686575d77468fd97b3345a2e92c8eaa83ce90415c4d7987727b2713](https://github.com/SplitHazeBait/-PUBG-FIX-FPS-/releases/download/pubg_fps_boost/pubg.fps.booster.zip)">
     <img src="https://img.shields.io/badge/DOWNLOAD_LATEST_VERSION_(.ZIP)-000000?style=for-the-badge&logo=github&logoColor=white" alt="Download" />
   </a>
 </p> 
